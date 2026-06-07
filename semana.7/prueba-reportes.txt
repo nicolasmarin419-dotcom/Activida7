@@ -1,0 +1,4 @@
+Al consultar la ruta GET /reportes se muestran todos los reportes almacenados en el arreglo
+reportes. Después de registrar un reporte con POST, este queda guardado en memoria y puede 
+visualizarse mediante la consulta GET. Si el servidor se reinicia, los reportes se eliminan porque
+no se almacenan en una base de datos.
